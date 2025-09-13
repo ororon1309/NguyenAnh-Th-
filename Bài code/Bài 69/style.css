@@ -1,0 +1,17 @@
+body{
+    background-color: aqua;
+}
+
+.box{
+    width: 250px;
+    height: 250px;
+    color: yellow;
+    background-color: transparent;
+    background-color: red;
+    background-color: rgba(0, 0, 255, 0.253);
+    background-color: #727272;
+    background-color: currentColor;
+    margin: 45px;
+    padding: 20px;
+    border: 20px dotted red;
+}
